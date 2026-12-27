@@ -1,3 +1,5 @@
+import DisciplineList from "../components/DisciplineList";
+
 export default function HomePage() {
   return (
     <main className="min-h-screen">
@@ -11,9 +13,7 @@ export default function HomePage() {
           </p>
         </div>
       </header>
-      <p className="mx-auto max-w-3xl px-6 py-10 leading-8">
-        سایت در حال ساخت است.
-      </p>
+      <DisciplineList />
     </main>
   );
 }
