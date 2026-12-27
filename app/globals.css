@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0b2545;
+  --color-science: #1769aa;
+  --color-mist: #f2f5f8;
+  --font-sans: var(--font-vazir), Tahoma, sans-serif;
+}
+
+body {
+  background: var(--color-mist);
+  color: var(--color-navy);
+}
